@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+.vscode/
+out/
+build/
+cmake-build-*/
+
+# CMake
+CMakeUserPresets.json
+CMakeFiles/
+CMakeCache.txt
+
+# Build outputs
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.idb
+
+# OS
+.DS_Store
+Thumbs.db
